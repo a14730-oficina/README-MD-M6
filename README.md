@@ -61,3 +61,7 @@ Principais Dificuldades: A criação de uma consulta SQL complexa para a pesquis
 Organização: Aprendi a estruturar melhor um projeto web.
 
 ---
+
+## 🔗 Repositório GitHub
+https://a14730-oficina.infinityfree.me/m6-inventario/
+
